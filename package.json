@@ -16,5 +16,8 @@
   "bugs": {
     "url": "https://github.com/LluisDam/servidor_web_node/issues"
   },
-  "homepage": "https://github.com/LluisDam/servidor_web_node#readme"
+  "homepage": "https://github.com/LluisDam/servidor_web_node#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
 }
